@@ -221,7 +221,7 @@ Si no quiere instalar supabase cli y probarlo en un entorno local, puedes config
    ```
    Para evitar que nos roben las credenciales al subirlo a un repositorio publico, descargue el txt desde su cuenta institucional para ver las credenciales.
 
-   https://drive.google.com/file/d/1hqpxiD_zJkqX7CYQOn2OPB33aqeZxtRY/view?usp=sharing
+   https://drive.google.com/file/d/1qhPp0yx8zBR9HdOY5yvbgr_Za8mIe_rV/view?usp=sharing
    
    ```
 
